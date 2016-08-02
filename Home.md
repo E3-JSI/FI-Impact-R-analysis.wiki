@@ -5,7 +5,8 @@
 - accelerators shorthand.csv
 - additional-funding.txt
 - all indicators-Table 1.csv
-- **features.csv** This file describes which columns are used in the analysis and how. See [documentation](Features).
+- **features.csv**  
+    This file describes which columns are used in the analysis and how. See [documentation](Features).
 - fi-impact-export.txt
 - Final FIWARE Usage Assessment Scorecard.csv
 - MATCHING-Table 1.csv
