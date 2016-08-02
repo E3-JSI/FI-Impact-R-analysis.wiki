@@ -23,10 +23,13 @@ The FI-PPP projects are listed in `Projects-Table 1.csv`. Each line contains a n
 
 ## Files
 
-- Main file: run.R
-- Functions: utility.R
-- Data imports: import.R, partners.R
-- Connectivity (project partners) computations: partners.R
+- **Main file**: `run.R`  
+    This is the file that needs to be run to obtain computations.
+- **Functions**: `utility.R`.
+- **Data imports**: `import.R`, `partners.R`  
+    These scripts import data from the csv files.
+- **Connectivity computations**: `partners.R`  
+    
 - Binary (yes/no, etc) accelerator property computations: binary.R
 - Correlations computations: correlations.R
 - Boxplots for categories: boxplot.R
