@@ -29,9 +29,14 @@ The FI-PPP projects are listed in `Projects-Table 1.csv`. Each line contains a n
 - **Data imports**: `import.R`, `partners.R`  
     These scripts import data from the csv files.
 - **Connectivity computations**: `partners.R`  
-    
-- Binary (yes/no, etc) accelerator property computations: binary.R
-- Correlations computations: correlations.R
-- Boxplots for categories: boxplot.R
-- Score overview tables and histograms: overview.R
-- T-test computations: ttest.R
+    Outputs edge list for the connectivity graph and csv file with different degrees of connectivity.
+- **Binary accelerator property computations**: `binary.R`  
+    Outputs CDF diagrams and practice score csv files.
+- **Correlations computations**: `correlations.R`  
+    Outputs heatmaps of correlations with corresponding csv files with values and sample sizes.
+- **Boxplots for categories**: `boxplot.R`  
+    Outputs boxplots for binary and categorical indicators and boxplots for comparing accelerators.
+- **Score overview tables and histograms**: `overview.R`  
+    Outputs 5-bin histograms for scores (overall and per accelerator) and corresponding csv files.
+- **T-test computations**: `ttest.R`  
+    Outputs t-tests for binary and numeric indicators.
